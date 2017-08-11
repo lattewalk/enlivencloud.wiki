@@ -32,5 +32,5 @@
 `> gradle -q dependencies`
 
 ### CLI to generate build profile
-`> gradle task1 --profile 
+`> gradle task1 --profile`
 
