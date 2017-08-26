@@ -8,12 +8,17 @@
 `> ./gradlew wrapper --gradle-version=4.1 --distribution-type=bin`
 
 ## Create Gradle Project
-Create project root directory like  
+`>  gradle init --type java-application`  
+`> gradlew build`  
+
+### Create project root directory from scratch
 `> mkdir myproject`  
 `> cd myproject`  
 `> touch build.gradle`  
 `> gradle tasks`  
 `> gradle wrapper //generate wrapper files from gradle project`  
+### Create java application project from scratch
+
 
 ## Run Gradle CLIs
 ### CLI to run multiple tasks 
