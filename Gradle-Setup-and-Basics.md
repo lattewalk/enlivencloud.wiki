@@ -8,12 +8,12 @@
 `> ./gradlew wrapper --gradle-version=4.1 --distribution-type=bin`
 
 ## Create Gradle Project
-create project root directory like 
-`> mkdir myproject`
-`> cd myproject`
-`> touch build.gradle`
-`> gradle tasks`
-`> gradle wrapper //generate wrapper files from gradle project`
+Create project root directory like  
+`> mkdir myproject`  
+`> cd myproject`  
+`> touch build.gradle`  
+`> gradle tasks`  
+`> gradle wrapper //generate wrapper files from gradle project`  
 
 ## Run Gradle CLIs
 ### CLI to run multiple tasks 
