@@ -16,8 +16,7 @@
 `> gradle wrapper //generate wrapper files from gradle project`  
 ### Create java application project from scratch
 `>  gradle init --type java-application`  
-`> gradlew build`  
-
+`> ./gradlew build`  
 
 ## Run Gradle CLIs
 ### CLI to run multiple tasks 
