@@ -1,12 +1,21 @@
 [Gradle WebSite](https://gradle.org/install/)
 
-### Installation Gradle
+## Installation Gradle
 `> brew update && brew install gradle`
-### Upgrade Gradle
+## Upgrade Gradle
 `> brew upgrade gradle`
-### Upgrade with the Gradle Wrapper
+## Upgrade with the Gradle Wrapper
 `> ./gradlew wrapper --gradle-version=4.1 --distribution-type=bin`
 
+## Create Gradle Project
+create project root directory like 
+`> mkdir myproject`
+`> cd myproject`
+`> touch build.gradle`
+`> gradle tasks`
+`> gradle wrapper //generate wrapper files from gradle project`
+
+## Run Gradle CLIs
 ### CLI to run multiple tasks 
 `> gradle task1 task2`
 
@@ -33,4 +42,3 @@
 
 ### CLI to generate build profile
 `> gradle task1 --profile`
-
